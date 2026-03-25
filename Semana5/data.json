@@ -1,0 +1,2402 @@
+[
+	{
+		"VeiculoID": 1,
+		"Modelo": 2,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 370
+	},
+	{
+		"VeiculoID": 2,
+		"Modelo": 9,
+		"Marca": 0,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 860
+	},
+	{
+		"VeiculoID": 3,
+		"Modelo": 9,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 373
+	},
+	{
+		"VeiculoID": 4,
+		"Modelo": 5,
+		"Marca": 4,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 225
+	},
+	{
+		"VeiculoID": 5,
+		"Modelo": 9,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 1069
+	},
+	{
+		"VeiculoID": 6,
+		"Modelo": 6,
+		"Marca": 0,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1409
+	},
+	{
+		"VeiculoID": 7,
+		"Modelo": 3,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 329
+	},
+	{
+		"VeiculoID": 8,
+		"Modelo": 6,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 1629
+	},
+	{
+		"VeiculoID": 9,
+		"Modelo": 5,
+		"Marca": 4,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 412
+	},
+	{
+		"VeiculoID": 10,
+		"Modelo": 6,
+		"Marca": 3,
+		"Ano": 2023,
+		"Status": 2,
+		"PrecoDiaria": 469
+	},
+	{
+		"VeiculoID": 11,
+		"Modelo": 10,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1205
+	},
+	{
+		"VeiculoID": 12,
+		"Modelo": 9,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 933
+	},
+	{
+		"VeiculoID": 13,
+		"Modelo": 5,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 762
+	},
+	{
+		"VeiculoID": 14,
+		"Modelo": 10,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1220
+	},
+	{
+		"VeiculoID": 15,
+		"Modelo": 7,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 396
+	},
+	{
+		"VeiculoID": 16,
+		"Modelo": 10,
+		"Marca": 0,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 1609
+	},
+	{
+		"VeiculoID": 17,
+		"Modelo": 4,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1646
+	},
+	{
+		"VeiculoID": 18,
+		"Modelo": 10,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 1686
+	},
+	{
+		"VeiculoID": 19,
+		"Modelo": 7,
+		"Marca": 2,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 1227
+	},
+	{
+		"VeiculoID": 20,
+		"Modelo": 8,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 1093
+	},
+	{
+		"VeiculoID": 21,
+		"Modelo": 5,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 787
+	},
+	{
+		"VeiculoID": 22,
+		"Modelo": 10,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1131
+	},
+	{
+		"VeiculoID": 23,
+		"Modelo": 6,
+		"Marca": 4,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1589
+	},
+	{
+		"VeiculoID": 24,
+		"Modelo": 4,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1510
+	},
+	{
+		"VeiculoID": 25,
+		"Modelo": 2,
+		"Marca": 0,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 1666
+	},
+	{
+		"VeiculoID": 26,
+		"Modelo": 4,
+		"Marca": 0,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 472
+	},
+	{
+		"VeiculoID": 27,
+		"Modelo": 3,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 1349
+	},
+	{
+		"VeiculoID": 28,
+		"Modelo": 7,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 966
+	},
+	{
+		"VeiculoID": 29,
+		"Modelo": 9,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 1209
+	},
+	{
+		"VeiculoID": 30,
+		"Modelo": 4,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 295
+	},
+	{
+		"VeiculoID": 31,
+		"Modelo": 9,
+		"Marca": 4,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1201
+	},
+	{
+		"VeiculoID": 32,
+		"Modelo": 7,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1205
+	},
+	{
+		"VeiculoID": 33,
+		"Modelo": 9,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 725
+	},
+	{
+		"VeiculoID": 34,
+		"Modelo": 7,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 211
+	},
+	{
+		"VeiculoID": 35,
+		"Modelo": 6,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1104
+	},
+	{
+		"VeiculoID": 36,
+		"Modelo": 2,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 1442
+	},
+	{
+		"VeiculoID": 37,
+		"Modelo": 10,
+		"Marca": 0,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 650
+	},
+	{
+		"VeiculoID": 38,
+		"Modelo": 8,
+		"Marca": 4,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 1452
+	},
+	{
+		"VeiculoID": 39,
+		"Modelo": 5,
+		"Marca": 0,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1177
+	},
+	{
+		"VeiculoID": 40,
+		"Modelo": 4,
+		"Marca": 0,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 329
+	},
+	{
+		"VeiculoID": 41,
+		"Modelo": 9,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 1078
+	},
+	{
+		"VeiculoID": 42,
+		"Modelo": 4,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1250
+	},
+	{
+		"VeiculoID": 43,
+		"Modelo": 9,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1516
+	},
+	{
+		"VeiculoID": 44,
+		"Modelo": 2,
+		"Marca": 4,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 283
+	},
+	{
+		"VeiculoID": 45,
+		"Modelo": 6,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 1366
+	},
+	{
+		"VeiculoID": 46,
+		"Modelo": 7,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 469
+	},
+	{
+		"VeiculoID": 47,
+		"Modelo": 3,
+		"Marca": 0,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 1151
+	},
+	{
+		"VeiculoID": 48,
+		"Modelo": 6,
+		"Marca": 3,
+		"Ano": 2023,
+		"Status": 2,
+		"PrecoDiaria": 1637
+	},
+	{
+		"VeiculoID": 49,
+		"Modelo": 2,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 214
+	},
+	{
+		"VeiculoID": 50,
+		"Modelo": 9,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1031
+	},
+	{
+		"VeiculoID": 51,
+		"Modelo": 8,
+		"Marca": 4,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 647
+	},
+	{
+		"VeiculoID": 52,
+		"Modelo": 3,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 721
+	},
+	{
+		"VeiculoID": 53,
+		"Modelo": 3,
+		"Marca": 0,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1152
+	},
+	{
+		"VeiculoID": 54,
+		"Modelo": 4,
+		"Marca": 4,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 640
+	},
+	{
+		"VeiculoID": 55,
+		"Modelo": 9,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 441
+	},
+	{
+		"VeiculoID": 56,
+		"Modelo": 4,
+		"Marca": 3,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 1687
+	},
+	{
+		"VeiculoID": 57,
+		"Modelo": 9,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 586
+	},
+	{
+		"VeiculoID": 58,
+		"Modelo": 9,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1628
+	},
+	{
+		"VeiculoID": 59,
+		"Modelo": 9,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 684
+	},
+	{
+		"VeiculoID": 60,
+		"Modelo": 2,
+		"Marca": 4,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 1482
+	},
+	{
+		"VeiculoID": 61,
+		"Modelo": 4,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 513
+	},
+	{
+		"VeiculoID": 62,
+		"Modelo": 1,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 698
+	},
+	{
+		"VeiculoID": 63,
+		"Modelo": 4,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 1462
+	},
+	{
+		"VeiculoID": 64,
+		"Modelo": 6,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 292
+	},
+	{
+		"VeiculoID": 65,
+		"Modelo": 4,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 1463
+	},
+	{
+		"VeiculoID": 66,
+		"Modelo": 7,
+		"Marca": 1,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 567
+	},
+	{
+		"VeiculoID": 67,
+		"Modelo": 3,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 542
+	},
+	{
+		"VeiculoID": 68,
+		"Modelo": 2,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1130
+	},
+	{
+		"VeiculoID": 69,
+		"Modelo": 1,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 1543
+	},
+	{
+		"VeiculoID": 70,
+		"Modelo": 10,
+		"Marca": 4,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 985
+	},
+	{
+		"VeiculoID": 71,
+		"Modelo": 4,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 2,
+		"PrecoDiaria": 553
+	},
+	{
+		"VeiculoID": 72,
+		"Modelo": 8,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 1557
+	},
+	{
+		"VeiculoID": 73,
+		"Modelo": 3,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 1417
+	},
+	{
+		"VeiculoID": 74,
+		"Modelo": 8,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 616
+	},
+	{
+		"VeiculoID": 75,
+		"Modelo": 9,
+		"Marca": 4,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 877
+	},
+	{
+		"VeiculoID": 76,
+		"Modelo": 7,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 501
+	},
+	{
+		"VeiculoID": 77,
+		"Modelo": 3,
+		"Marca": 0,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 497
+	},
+	{
+		"VeiculoID": 78,
+		"Modelo": 6,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1522
+	},
+	{
+		"VeiculoID": 79,
+		"Modelo": 3,
+		"Marca": 0,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1518
+	},
+	{
+		"VeiculoID": 80,
+		"Modelo": 5,
+		"Marca": 3,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 822
+	},
+	{
+		"VeiculoID": 81,
+		"Modelo": 8,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 1189
+	},
+	{
+		"VeiculoID": 82,
+		"Modelo": 4,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 793
+	},
+	{
+		"VeiculoID": 83,
+		"Modelo": 9,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 951
+	},
+	{
+		"VeiculoID": 84,
+		"Modelo": 7,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 2,
+		"PrecoDiaria": 438
+	},
+	{
+		"VeiculoID": 85,
+		"Modelo": 1,
+		"Marca": 0,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 302
+	},
+	{
+		"VeiculoID": 86,
+		"Modelo": 3,
+		"Marca": 2,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 398
+	},
+	{
+		"VeiculoID": 87,
+		"Modelo": 1,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 1369
+	},
+	{
+		"VeiculoID": 88,
+		"Modelo": 8,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1447
+	},
+	{
+		"VeiculoID": 89,
+		"Modelo": 6,
+		"Marca": 3,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 274
+	},
+	{
+		"VeiculoID": 90,
+		"Modelo": 3,
+		"Marca": 0,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 1451
+	},
+	{
+		"VeiculoID": 91,
+		"Modelo": 8,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1615
+	},
+	{
+		"VeiculoID": 92,
+		"Modelo": 4,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 594
+	},
+	{
+		"VeiculoID": 93,
+		"Modelo": 2,
+		"Marca": 3,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 1324
+	},
+	{
+		"VeiculoID": 94,
+		"Modelo": 9,
+		"Marca": 2,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 683
+	},
+	{
+		"VeiculoID": 95,
+		"Modelo": 9,
+		"Marca": 1,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1537
+	},
+	{
+		"VeiculoID": 96,
+		"Modelo": 2,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 601
+	},
+	{
+		"VeiculoID": 97,
+		"Modelo": 3,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 1499
+	},
+	{
+		"VeiculoID": 98,
+		"Modelo": 10,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1658
+	},
+	{
+		"VeiculoID": 99,
+		"Modelo": 2,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 683
+	},
+	{
+		"VeiculoID": 100,
+		"Modelo": 3,
+		"Marca": 2,
+		"Ano": 2023,
+		"Status": 2,
+		"PrecoDiaria": 989
+	},
+	{
+		"VeiculoID": 101,
+		"Modelo": 4,
+		"Marca": 4,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1253
+	},
+	{
+		"VeiculoID": 102,
+		"Modelo": 2,
+		"Marca": 0,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 540
+	},
+	{
+		"VeiculoID": 103,
+		"Modelo": 8,
+		"Marca": 3,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 1368
+	},
+	{
+		"VeiculoID": 104,
+		"Modelo": 9,
+		"Marca": 1,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 1411
+	},
+	{
+		"VeiculoID": 105,
+		"Modelo": 8,
+		"Marca": 4,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1195
+	},
+	{
+		"VeiculoID": 106,
+		"Modelo": 6,
+		"Marca": 4,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 1697
+	},
+	{
+		"VeiculoID": 107,
+		"Modelo": 9,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 803
+	},
+	{
+		"VeiculoID": 108,
+		"Modelo": 5,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 1105
+	},
+	{
+		"VeiculoID": 109,
+		"Modelo": 3,
+		"Marca": 2,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 202
+	},
+	{
+		"VeiculoID": 110,
+		"Modelo": 4,
+		"Marca": 4,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 245
+	},
+	{
+		"VeiculoID": 111,
+		"Modelo": 10,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 281
+	},
+	{
+		"VeiculoID": 112,
+		"Modelo": 8,
+		"Marca": 2,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 788
+	},
+	{
+		"VeiculoID": 113,
+		"Modelo": 2,
+		"Marca": 4,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 770
+	},
+	{
+		"VeiculoID": 114,
+		"Modelo": 1,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 1594
+	},
+	{
+		"VeiculoID": 115,
+		"Modelo": 1,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 438
+	},
+	{
+		"VeiculoID": 116,
+		"Modelo": 8,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 1052
+	},
+	{
+		"VeiculoID": 117,
+		"Modelo": 2,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 386
+	},
+	{
+		"VeiculoID": 118,
+		"Modelo": 9,
+		"Marca": 0,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1294
+	},
+	{
+		"VeiculoID": 119,
+		"Modelo": 7,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 244
+	},
+	{
+		"VeiculoID": 120,
+		"Modelo": 7,
+		"Marca": 0,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 1225
+	},
+	{
+		"VeiculoID": 121,
+		"Modelo": 3,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1272
+	},
+	{
+		"VeiculoID": 122,
+		"Modelo": 7,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 739
+	},
+	{
+		"VeiculoID": 123,
+		"Modelo": 1,
+		"Marca": 4,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1123
+	},
+	{
+		"VeiculoID": 124,
+		"Modelo": 9,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 1107
+	},
+	{
+		"VeiculoID": 125,
+		"Modelo": 8,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 223
+	},
+	{
+		"VeiculoID": 126,
+		"Modelo": 3,
+		"Marca": 0,
+		"Ano": 2023,
+		"Status": 2,
+		"PrecoDiaria": 1390
+	},
+	{
+		"VeiculoID": 127,
+		"Modelo": 9,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 812
+	},
+	{
+		"VeiculoID": 128,
+		"Modelo": 9,
+		"Marca": 4,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 1156
+	},
+	{
+		"VeiculoID": 129,
+		"Modelo": 7,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 1691
+	},
+	{
+		"VeiculoID": 130,
+		"Modelo": 9,
+		"Marca": 4,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 1422
+	},
+	{
+		"VeiculoID": 131,
+		"Modelo": 9,
+		"Marca": 4,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 462
+	},
+	{
+		"VeiculoID": 132,
+		"Modelo": 3,
+		"Marca": 4,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 1477
+	},
+	{
+		"VeiculoID": 133,
+		"Modelo": 2,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 335
+	},
+	{
+		"VeiculoID": 134,
+		"Modelo": 7,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 302
+	},
+	{
+		"VeiculoID": 135,
+		"Modelo": 7,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 1432
+	},
+	{
+		"VeiculoID": 136,
+		"Modelo": 7,
+		"Marca": 4,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 459
+	},
+	{
+		"VeiculoID": 137,
+		"Modelo": 9,
+		"Marca": 0,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1415
+	},
+	{
+		"VeiculoID": 138,
+		"Modelo": 1,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 572
+	},
+	{
+		"VeiculoID": 139,
+		"Modelo": 5,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1268
+	},
+	{
+		"VeiculoID": 140,
+		"Modelo": 7,
+		"Marca": 1,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 1540
+	},
+	{
+		"VeiculoID": 141,
+		"Modelo": 9,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 908
+	},
+	{
+		"VeiculoID": 142,
+		"Modelo": 7,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 338
+	},
+	{
+		"VeiculoID": 143,
+		"Modelo": 3,
+		"Marca": 4,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 1460
+	},
+	{
+		"VeiculoID": 144,
+		"Modelo": 4,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 521
+	},
+	{
+		"VeiculoID": 145,
+		"Modelo": 8,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 813
+	},
+	{
+		"VeiculoID": 146,
+		"Modelo": 5,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 1115
+	},
+	{
+		"VeiculoID": 147,
+		"Modelo": 2,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 846
+	},
+	{
+		"VeiculoID": 148,
+		"Modelo": 9,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 924
+	},
+	{
+		"VeiculoID": 149,
+		"Modelo": 5,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 1185
+	},
+	{
+		"VeiculoID": 150,
+		"Modelo": 5,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 732
+	},
+	{
+		"VeiculoID": 151,
+		"Modelo": 4,
+		"Marca": 3,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 448
+	},
+	{
+		"VeiculoID": 152,
+		"Modelo": 4,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 962
+	},
+	{
+		"VeiculoID": 153,
+		"Modelo": 10,
+		"Marca": 0,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 1576
+	},
+	{
+		"VeiculoID": 154,
+		"Modelo": 6,
+		"Marca": 4,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 1332
+	},
+	{
+		"VeiculoID": 155,
+		"Modelo": 6,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 347
+	},
+	{
+		"VeiculoID": 156,
+		"Modelo": 3,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 334
+	},
+	{
+		"VeiculoID": 157,
+		"Modelo": 1,
+		"Marca": 0,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 1176
+	},
+	{
+		"VeiculoID": 158,
+		"Modelo": 9,
+		"Marca": 4,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1571
+	},
+	{
+		"VeiculoID": 159,
+		"Modelo": 1,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 648
+	},
+	{
+		"VeiculoID": 160,
+		"Modelo": 4,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 971
+	},
+	{
+		"VeiculoID": 161,
+		"Modelo": 9,
+		"Marca": 0,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 367
+	},
+	{
+		"VeiculoID": 162,
+		"Modelo": 8,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 1089
+	},
+	{
+		"VeiculoID": 163,
+		"Modelo": 5,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 222
+	},
+	{
+		"VeiculoID": 164,
+		"Modelo": 5,
+		"Marca": 0,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 844
+	},
+	{
+		"VeiculoID": 165,
+		"Modelo": 2,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 1128
+	},
+	{
+		"VeiculoID": 166,
+		"Modelo": 6,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 1054
+	},
+	{
+		"VeiculoID": 167,
+		"Modelo": 6,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 1276
+	},
+	{
+		"VeiculoID": 168,
+		"Modelo": 7,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1360
+	},
+	{
+		"VeiculoID": 169,
+		"Modelo": 9,
+		"Marca": 2,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 1071
+	},
+	{
+		"VeiculoID": 170,
+		"Modelo": 4,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 1426
+	},
+	{
+		"VeiculoID": 171,
+		"Modelo": 5,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1280
+	},
+	{
+		"VeiculoID": 172,
+		"Modelo": 5,
+		"Marca": 4,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 1421
+	},
+	{
+		"VeiculoID": 173,
+		"Modelo": 9,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 660
+	},
+	{
+		"VeiculoID": 174,
+		"Modelo": 7,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 640
+	},
+	{
+		"VeiculoID": 175,
+		"Modelo": 7,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 557
+	},
+	{
+		"VeiculoID": 176,
+		"Modelo": 9,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1147
+	},
+	{
+		"VeiculoID": 177,
+		"Modelo": 3,
+		"Marca": 3,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 801
+	},
+	{
+		"VeiculoID": 178,
+		"Modelo": 9,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1519
+	},
+	{
+		"VeiculoID": 179,
+		"Modelo": 7,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 1504
+	},
+	{
+		"VeiculoID": 180,
+		"Modelo": 6,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 583
+	},
+	{
+		"VeiculoID": 181,
+		"Modelo": 7,
+		"Marca": 1,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 384
+	},
+	{
+		"VeiculoID": 182,
+		"Modelo": 1,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1381
+	},
+	{
+		"VeiculoID": 183,
+		"Modelo": 4,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 716
+	},
+	{
+		"VeiculoID": 184,
+		"Modelo": 7,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 857
+	},
+	{
+		"VeiculoID": 185,
+		"Modelo": 3,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 711
+	},
+	{
+		"VeiculoID": 186,
+		"Modelo": 10,
+		"Marca": 1,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 514
+	},
+	{
+		"VeiculoID": 187,
+		"Modelo": 6,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 850
+	},
+	{
+		"VeiculoID": 188,
+		"Modelo": 8,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 261
+	},
+	{
+		"VeiculoID": 189,
+		"Modelo": 6,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 920
+	},
+	{
+		"VeiculoID": 190,
+		"Modelo": 9,
+		"Marca": 0,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1101
+	},
+	{
+		"VeiculoID": 191,
+		"Modelo": 4,
+		"Marca": 3,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 1672
+	},
+	{
+		"VeiculoID": 192,
+		"Modelo": 2,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1114
+	},
+	{
+		"VeiculoID": 193,
+		"Modelo": 4,
+		"Marca": 4,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 673
+	},
+	{
+		"VeiculoID": 194,
+		"Modelo": 9,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1202
+	},
+	{
+		"VeiculoID": 195,
+		"Modelo": 6,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 440
+	},
+	{
+		"VeiculoID": 196,
+		"Modelo": 7,
+		"Marca": 1,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 301
+	},
+	{
+		"VeiculoID": 197,
+		"Modelo": 4,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 881
+	},
+	{
+		"VeiculoID": 198,
+		"Modelo": 4,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1637
+	},
+	{
+		"VeiculoID": 199,
+		"Modelo": 6,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 1045
+	},
+	{
+		"VeiculoID": 200,
+		"Modelo": 5,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 995
+	},
+	{
+		"VeiculoID": 201,
+		"Modelo": 6,
+		"Marca": 0,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 995
+	},
+	{
+		"VeiculoID": 202,
+		"Modelo": 4,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1563
+	},
+	{
+		"VeiculoID": 203,
+		"Modelo": 7,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 851
+	},
+	{
+		"VeiculoID": 204,
+		"Modelo": 8,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1038
+	},
+	{
+		"VeiculoID": 205,
+		"Modelo": 7,
+		"Marca": 4,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 969
+	},
+	{
+		"VeiculoID": 206,
+		"Modelo": 3,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 434
+	},
+	{
+		"VeiculoID": 207,
+		"Modelo": 5,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 1296
+	},
+	{
+		"VeiculoID": 208,
+		"Modelo": 2,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1601
+	},
+	{
+		"VeiculoID": 209,
+		"Modelo": 8,
+		"Marca": 1,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 355
+	},
+	{
+		"VeiculoID": 210,
+		"Modelo": 6,
+		"Marca": 4,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1219
+	},
+	{
+		"VeiculoID": 211,
+		"Modelo": 7,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 1178
+	},
+	{
+		"VeiculoID": 212,
+		"Modelo": 4,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 1656
+	},
+	{
+		"VeiculoID": 213,
+		"Modelo": 1,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1526
+	},
+	{
+		"VeiculoID": 214,
+		"Modelo": 7,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 689
+	},
+	{
+		"VeiculoID": 215,
+		"Modelo": 5,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 542
+	},
+	{
+		"VeiculoID": 216,
+		"Modelo": 1,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 326
+	},
+	{
+		"VeiculoID": 217,
+		"Modelo": 3,
+		"Marca": 2,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 1692
+	},
+	{
+		"VeiculoID": 218,
+		"Modelo": 9,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1037
+	},
+	{
+		"VeiculoID": 219,
+		"Modelo": 5,
+		"Marca": 4,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 1346
+	},
+	{
+		"VeiculoID": 220,
+		"Modelo": 1,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 399
+	},
+	{
+		"VeiculoID": 221,
+		"Modelo": 8,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 322
+	},
+	{
+		"VeiculoID": 222,
+		"Modelo": 7,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 566
+	},
+	{
+		"VeiculoID": 223,
+		"Modelo": 1,
+		"Marca": 0,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 1689
+	},
+	{
+		"VeiculoID": 224,
+		"Modelo": 9,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 644
+	},
+	{
+		"VeiculoID": 225,
+		"Modelo": 5,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 2,
+		"PrecoDiaria": 1620
+	},
+	{
+		"VeiculoID": 226,
+		"Modelo": 7,
+		"Marca": 0,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 414
+	},
+	{
+		"VeiculoID": 227,
+		"Modelo": 3,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 347
+	},
+	{
+		"VeiculoID": 228,
+		"Modelo": 2,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 1396
+	},
+	{
+		"VeiculoID": 229,
+		"Modelo": 2,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 1581
+	},
+	{
+		"VeiculoID": 230,
+		"Modelo": 8,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 687
+	},
+	{
+		"VeiculoID": 231,
+		"Modelo": 9,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 365
+	},
+	{
+		"VeiculoID": 232,
+		"Modelo": 2,
+		"Marca": 0,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 287
+	},
+	{
+		"VeiculoID": 233,
+		"Modelo": 7,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1382
+	},
+	{
+		"VeiculoID": 234,
+		"Modelo": 7,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 259
+	},
+	{
+		"VeiculoID": 235,
+		"Modelo": 3,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 256
+	},
+	{
+		"VeiculoID": 236,
+		"Modelo": 4,
+		"Marca": 0,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 1487
+	},
+	{
+		"VeiculoID": 237,
+		"Modelo": 6,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 447
+	},
+	{
+		"VeiculoID": 238,
+		"Modelo": 5,
+		"Marca": 4,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 809
+	},
+	{
+		"VeiculoID": 239,
+		"Modelo": 1,
+		"Marca": 3,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 267
+	},
+	{
+		"VeiculoID": 240,
+		"Modelo": 9,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 338
+	},
+	{
+		"VeiculoID": 241,
+		"Modelo": 2,
+		"Marca": 1,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 223
+	},
+	{
+		"VeiculoID": 242,
+		"Modelo": 9,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 275
+	},
+	{
+		"VeiculoID": 243,
+		"Modelo": 6,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 470
+	},
+	{
+		"VeiculoID": 244,
+		"Modelo": 6,
+		"Marca": 2,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1562
+	},
+	{
+		"VeiculoID": 245,
+		"Modelo": 10,
+		"Marca": 2,
+		"Ano": 2023,
+		"Status": 2,
+		"PrecoDiaria": 448
+	},
+	{
+		"VeiculoID": 246,
+		"Modelo": 2,
+		"Marca": 0,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 291
+	},
+	{
+		"VeiculoID": 247,
+		"Modelo": 7,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1188
+	},
+	{
+		"VeiculoID": 248,
+		"Modelo": 6,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1686
+	},
+	{
+		"VeiculoID": 249,
+		"Modelo": 4,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1703
+	},
+	{
+		"VeiculoID": 250,
+		"Modelo": 3,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1062
+	},
+	{
+		"VeiculoID": 251,
+		"Modelo": 1,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1466
+	},
+	{
+		"VeiculoID": 252,
+		"Modelo": 9,
+		"Marca": 0,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 254
+	},
+	{
+		"VeiculoID": 253,
+		"Modelo": 2,
+		"Marca": 2,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 726
+	},
+	{
+		"VeiculoID": 254,
+		"Modelo": 8,
+		"Marca": 0,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 1307
+	},
+	{
+		"VeiculoID": 255,
+		"Modelo": 2,
+		"Marca": 1,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 1611
+	},
+	{
+		"VeiculoID": 256,
+		"Modelo": 9,
+		"Marca": 0,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 686
+	},
+	{
+		"VeiculoID": 257,
+		"Modelo": 4,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 538
+	},
+	{
+		"VeiculoID": 258,
+		"Modelo": 6,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 387
+	},
+	{
+		"VeiculoID": 259,
+		"Modelo": 6,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 770
+	},
+	{
+		"VeiculoID": 260,
+		"Modelo": 9,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 1337
+	},
+	{
+		"VeiculoID": 261,
+		"Modelo": 6,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 704
+	},
+	{
+		"VeiculoID": 262,
+		"Modelo": 3,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 334
+	},
+	{
+		"VeiculoID": 263,
+		"Modelo": 5,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1441
+	},
+	{
+		"VeiculoID": 264,
+		"Modelo": 7,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 863
+	},
+	{
+		"VeiculoID": 265,
+		"Modelo": 8,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 261
+	},
+	{
+		"VeiculoID": 266,
+		"Modelo": 10,
+		"Marca": 4,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 608
+	},
+	{
+		"VeiculoID": 267,
+		"Modelo": 4,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 1171
+	},
+	{
+		"VeiculoID": 268,
+		"Modelo": 5,
+		"Marca": 4,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 262
+	},
+	{
+		"VeiculoID": 269,
+		"Modelo": 3,
+		"Marca": 4,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 856
+	},
+	{
+		"VeiculoID": 270,
+		"Modelo": 5,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1065
+	},
+	{
+		"VeiculoID": 271,
+		"Modelo": 4,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 2,
+		"PrecoDiaria": 724
+	},
+	{
+		"VeiculoID": 272,
+		"Modelo": 6,
+		"Marca": 0,
+		"Ano": 2023,
+		"Status": 0,
+		"PrecoDiaria": 291
+	},
+	{
+		"VeiculoID": 273,
+		"Modelo": 6,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1390
+	},
+	{
+		"VeiculoID": 274,
+		"Modelo": 7,
+		"Marca": 3,
+		"Ano": 2020,
+		"Status": 0,
+		"PrecoDiaria": 380
+	},
+	{
+		"VeiculoID": 275,
+		"Modelo": 6,
+		"Marca": 0,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 403
+	},
+	{
+		"VeiculoID": 276,
+		"Modelo": 5,
+		"Marca": 1,
+		"Ano": 2020,
+		"Status": 2,
+		"PrecoDiaria": 443
+	},
+	{
+		"VeiculoID": 277,
+		"Modelo": 4,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1286
+	},
+	{
+		"VeiculoID": 278,
+		"Modelo": 1,
+		"Marca": 2,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 363
+	},
+	{
+		"VeiculoID": 279,
+		"Modelo": 3,
+		"Marca": 2,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 616
+	},
+	{
+		"VeiculoID": 280,
+		"Modelo": 3,
+		"Marca": 0,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 850
+	},
+	{
+		"VeiculoID": 281,
+		"Modelo": 10,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 1241
+	},
+	{
+		"VeiculoID": 282,
+		"Modelo": 5,
+		"Marca": 4,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 274
+	},
+	{
+		"VeiculoID": 283,
+		"Modelo": 10,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 408
+	},
+	{
+		"VeiculoID": 284,
+		"Modelo": 9,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 1066
+	},
+	{
+		"VeiculoID": 285,
+		"Modelo": 3,
+		"Marca": 2,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1546
+	},
+	{
+		"VeiculoID": 286,
+		"Modelo": 2,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 686
+	},
+	{
+		"VeiculoID": 287,
+		"Modelo": 1,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 715
+	},
+	{
+		"VeiculoID": 288,
+		"Modelo": 6,
+		"Marca": 2,
+		"Ano": 2023,
+		"Status": 2,
+		"PrecoDiaria": 1582
+	},
+	{
+		"VeiculoID": 289,
+		"Modelo": 1,
+		"Marca": 1,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1524
+	},
+	{
+		"VeiculoID": 290,
+		"Modelo": 7,
+		"Marca": 0,
+		"Ano": 2021,
+		"Status": 0,
+		"PrecoDiaria": 1171
+	},
+	{
+		"VeiculoID": 291,
+		"Modelo": 4,
+		"Marca": 3,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 821
+	},
+	{
+		"VeiculoID": 292,
+		"Modelo": 7,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 2,
+		"PrecoDiaria": 593
+	},
+	{
+		"VeiculoID": 293,
+		"Modelo": 6,
+		"Marca": 1,
+		"Ano": 2021,
+		"Status": 1,
+		"PrecoDiaria": 428
+	},
+	{
+		"VeiculoID": 294,
+		"Modelo": 4,
+		"Marca": 1,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 1422
+	},
+	{
+		"VeiculoID": 295,
+		"Modelo": 9,
+		"Marca": 1,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 867
+	},
+	{
+		"VeiculoID": 296,
+		"Modelo": 6,
+		"Marca": 0,
+		"Ano": 2021,
+		"Status": 2,
+		"PrecoDiaria": 1637
+	},
+	{
+		"VeiculoID": 297,
+		"Modelo": 8,
+		"Marca": 1,
+		"Ano": 2020,
+		"Status": 1,
+		"PrecoDiaria": 576
+	},
+	{
+		"VeiculoID": 298,
+		"Modelo": 2,
+		"Marca": 3,
+		"Ano": 2022,
+		"Status": 0,
+		"PrecoDiaria": 440
+	},
+	{
+		"VeiculoID": 299,
+		"Modelo": 6,
+		"Marca": 4,
+		"Ano": 2022,
+		"Status": 1,
+		"PrecoDiaria": 1037
+	},
+	{
+		"VeiculoID": 300,
+		"Modelo": 4,
+		"Marca": 4,
+		"Ano": 2023,
+		"Status": 1,
+		"PrecoDiaria": 453
+	}
+]
